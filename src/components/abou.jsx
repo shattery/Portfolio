@@ -40,7 +40,9 @@ export default function About() {
             Code-Strukturen. Besonders wichtig sind mir konsistente Designs und eine gute
             Developer Experience. Mit React, Astro und Tailwind CSS arbeite ich iterativ –
             prototypen, testen, verbessern – und lerne dabei kontinuierlich dazu, auch in
-            Bereichen wie Performance-Optimierung.
+            Bereichen wie Performance-Optimierung. Zu meinen Projekten gehören unter anderem
+            die fiktive Restaurant-Website Kraut & Knolle sowie die Demo-Website EBZ Dachtechnik
+            für einen Meisterbetrieb für Bedachung in Eisenach und Region.
           </p>
           <div className="mb-6">
             <h3 className="text-2xl font-semibold text-headingColor mb-2">Skills</h3>
