@@ -5,3 +5,13 @@ dist/
 .env*
 .vercel/
 .netlify/
+
+# AI- und Editor-Dateien
+.cursor/
+.claude/
+CLAUDE.md
+AGENTS.md
+.cursorrules
+.cursorignore
+.claude.json
+
